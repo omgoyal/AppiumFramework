@@ -1,0 +1,9 @@
+org\pageObjects\IOS\HomePage.class
+org\Utils\AndroidActions.class
+org\pageObjects\android\ProductCatalog.class
+org\Utils\AppiumUtils.class
+org\pageObjects\android\CartPage.class
+org\Utils\IOSActions.class
+org\Utils\AppiumUtils$1.class
+org\pageObjects\IOS\AlertViews.class
+org\pageObjects\android\FormPage.class
